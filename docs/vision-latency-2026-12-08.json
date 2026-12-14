@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-12-08T03:09:02.095616+00:00",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "image": {
+    "name": "1_Input.png",
+    "sha256": "6655933e34bf1b7e65b03cb001a687d05e01692706f642f08a17b2750a6722e0",
+    "width": 910,
+    "height": 584
+  },
+  "warmup_runs": 1,
+  "measured_runs": 5,
+  "median_seconds": {
+    "htmnet_seconds": 3.1834995999961393,
+    "yolo_seconds": 0.01561230000515934,
+    "chain_seconds": 3.3306321000127355
+  },
+  "samples": [
+    {
+      "htmnet_seconds": 3.1043315999995684,
+      "yolo_seconds": 0.016920299996854737,
+      "chain_seconds": 3.2532961999968393,
+      "detections": 2
+    },
+    {
+      "htmnet_seconds": 3.2201084999978775,
+      "yolo_seconds": 0.01410639999085106,
+      "chain_seconds": 3.3681031000014627,
+      "detections": 2
+    },
+    {
+      "htmnet_seconds": 3.2229615000105696,
+      "yolo_seconds": 0.014577999987523071,
+      "chain_seconds": 3.3719098000001395,
+      "detections": 2
+    },
+    {
+      "htmnet_seconds": 3.169980700011365,
+      "yolo_seconds": 0.016865199999301694,
+      "chain_seconds": 3.3202005000057397,
+      "detections": 2
+    },
+    {
+      "htmnet_seconds": 3.1834995999961393,
+      "yolo_seconds": 0.01561230000515934,
+      "chain_seconds": 3.3306321000127355,
+      "detections": 2
+    }
+  ]
+}

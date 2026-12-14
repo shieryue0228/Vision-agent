@@ -1,0 +1,391 @@
+{
+  "generated_at": "2026-12-08T02:59:18.565943+00:00",
+  "model_provider_configured": true,
+  "cases": [
+    {
+      "id": "I01",
+      "group": "intent",
+      "passed": true,
+      "latency_ms": 13333,
+      "tool_match": null,
+      "tool_started": 0,
+      "tool_succeeded": 0,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "chat",
+      "tool_names": [],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 45
+    },
+    {
+      "id": "I02",
+      "group": "intent",
+      "passed": true,
+      "latency_ms": 12185,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "image_info",
+      "tool_names": [
+        "get_image_info"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 7
+    },
+    {
+      "id": "I03",
+      "group": "intent",
+      "passed": true,
+      "latency_ms": 16669,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "detection",
+      "tool_names": [
+        "detect_objects"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 25
+    },
+    {
+      "id": "I04",
+      "group": "intent",
+      "passed": true,
+      "latency_ms": 16394,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "derain",
+      "tool_names": [
+        "derain_image"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 26
+    },
+    {
+      "id": "I05",
+      "group": "intent",
+      "passed": true,
+      "latency_ms": 13634,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "quality",
+      "tool_names": [
+        "assess_image_quality"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 19
+    },
+    {
+      "id": "T01",
+      "group": "tool",
+      "passed": true,
+      "latency_ms": 11551,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "image_info",
+      "tool_names": [
+        "get_image_info"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 18
+    },
+    {
+      "id": "T02",
+      "group": "tool",
+      "passed": true,
+      "latency_ms": 24804,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "detection",
+      "tool_names": [
+        "detect_objects"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 31
+    },
+    {
+      "id": "T03",
+      "group": "tool",
+      "passed": true,
+      "latency_ms": 18696,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "derain",
+      "tool_names": [
+        "derain_image"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 31
+    },
+    {
+      "id": "T04",
+      "group": "tool",
+      "passed": true,
+      "latency_ms": 16673,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "quality",
+      "tool_names": [
+        "assess_image_quality"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 44
+    },
+    {
+      "id": "T05",
+      "group": "tool",
+      "passed": true,
+      "latency_ms": 21194,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "quality",
+      "tool_names": [
+        "assess_image_quality"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 39
+    },
+    {
+      "id": "R01",
+      "group": "rag",
+      "passed": true,
+      "latency_ms": 15142,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": true,
+      "http_status": 200,
+      "intent": "knowledge",
+      "tool_names": [
+        "search_knowledge"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 11
+    },
+    {
+      "id": "R02",
+      "group": "rag",
+      "passed": true,
+      "latency_ms": 15844,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": true,
+      "http_status": 200,
+      "intent": "knowledge",
+      "tool_names": [
+        "search_knowledge"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 18
+    },
+    {
+      "id": "R03",
+      "group": "rag",
+      "passed": true,
+      "latency_ms": 11730,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": true,
+      "http_status": 200,
+      "intent": "knowledge",
+      "tool_names": [
+        "search_knowledge"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 8
+    },
+    {
+      "id": "R04",
+      "group": "rag",
+      "passed": true,
+      "latency_ms": 7508,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 1,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "knowledge",
+      "tool_names": [
+        "search_knowledge"
+      ],
+      "error_codes": [],
+      "status": "partial",
+      "token_events": 0
+    },
+    {
+      "id": "M01",
+      "group": "multi",
+      "passed": true,
+      "latency_ms": 25519,
+      "tool_match": true,
+      "tool_started": 2,
+      "tool_succeeded": 2,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "mixed",
+      "tool_names": [
+        "derain_image",
+        "detect_objects"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 52
+    },
+    {
+      "id": "M02",
+      "group": "multi",
+      "passed": true,
+      "latency_ms": 50474,
+      "tool_match": true,
+      "tool_started": 3,
+      "tool_succeeded": 3,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "mixed",
+      "tool_names": [
+        "derain_image",
+        "detect_objects",
+        "get_image_info"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 66
+    },
+    {
+      "id": "M03",
+      "group": "multi",
+      "passed": true,
+      "latency_ms": 26000,
+      "tool_match": true,
+      "tool_started": 2,
+      "tool_succeeded": 2,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "mixed",
+      "tool_names": [
+        "derain_image",
+        "assess_image_quality"
+      ],
+      "error_codes": [],
+      "status": "succeeded",
+      "token_events": 11
+    },
+    {
+      "id": "E01",
+      "group": "error",
+      "passed": true,
+      "latency_ms": 4093,
+      "tool_match": null,
+      "tool_started": 0,
+      "tool_succeeded": 0,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "detection",
+      "tool_names": [],
+      "error_codes": [],
+      "status": "partial",
+      "token_events": 0
+    },
+    {
+      "id": "E02",
+      "group": "error",
+      "passed": true,
+      "latency_ms": 21577,
+      "tool_match": true,
+      "tool_started": 1,
+      "tool_succeeded": 0,
+      "retrieval_hit": null,
+      "http_status": 200,
+      "intent": "quality",
+      "tool_names": [
+        "assess_image_quality"
+      ],
+      "error_codes": [
+        "REFERENCE_REQUIRED"
+      ],
+      "status": "partial",
+      "token_events": 50
+    },
+    {
+      "id": "E03",
+      "group": "error",
+      "passed": true,
+      "latency_ms": 2,
+      "tool_match": null,
+      "tool_started": 0,
+      "tool_succeeded": 0,
+      "retrieval_hit": null,
+      "http_status": 404,
+      "intent": null,
+      "tool_names": [],
+      "error_codes": [
+        "NOT_FOUND"
+      ],
+      "status": null,
+      "token_events": 0
+    }
+  ],
+  "parallelism": 3,
+  "top_k": 5,
+  "tool_selection_accuracy": {
+    "matched": 17,
+    "total": 17,
+    "value": 1.0
+  },
+  "tool_execution_success_rate": {
+    "matched": 20,
+    "total": 21,
+    "value": 0.9524
+  },
+  "retrieval_hit_at_k": {
+    "matched": 3,
+    "total": 3,
+    "value": 1.0
+  },
+  "task_completion_rate": {
+    "matched": 20,
+    "total": 20,
+    "value": 1.0
+  },
+  "average_latency_ms": 17151.1
+}

@@ -1,0 +1,21 @@
+fastapi==0.115.13
+uvicorn==0.34.0
+pydantic==2.14.4
+pydantic-settings==2.7.1
+SQLAlchemy==2.0.41
+PyMySQL==1.1.1
+PyJWT==2.13.0
+bcrypt==5.0.0
+python-dotenv==1.1.0
+python-multipart==0.0.32
+cryptography==50.0.1
+alembic==1.16.1
+Pillow==11.2.1
+langchain-core==1.8.5
+langchain-openai==1.8.5
+langgraph==1.2.25
+langgraph-checkpoint-sqlite==3.1.0
+langchain-text-splitters==1.1.2
+chromadb==1.5.9
+PyMuPDF==1.26.5
+chroma-hnswlib==0.7.6; platform_system == "Windows"

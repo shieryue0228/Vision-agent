@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+.npm-cache/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+backend/data/
+backend/evaluation/local/
+*.pt
+*.pth
+*.sqlite3*

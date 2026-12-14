@@ -1,0 +1,17 @@
+numpy==1.26.4
+torch==2.3.0
+torchvision==0.18.0
+ultralytics==8.3.102
+opencv-python==4.10.0.84
+scikit-image==0.24.0
+pyiqa==0.1.13
+einops==0.8.0
+timm==0.9.16
+transformers==4.37.2
+sentence-transformers==3.0.1
+torchsummary==1.5.1
+huggingface-hub==0.26.5
+opencv-python-headless==4.10.0.84
+pytest==8.4.1
+httpx==0.28.1
+

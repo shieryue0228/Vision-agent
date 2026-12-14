@@ -1,0 +1,21 @@
+{"id":"I01","group":"intent","message":"你好，简单说说你有哪些功能。","intent":"chat"}
+{"id":"I02","group":"intent","message":"这张图片的分辨率和文件格式是什么？","images":["rain"],"intent":"image_info","tools":["get_image_info"]}
+{"id":"I03","group":"intent","message":"只帮我检测这张图片中的人。","images":["rain"],"intent":"detection","tools":["detect_objects"]}
+{"id":"I04","group":"intent","message":"请使用去雨模型恢复这张图片。","images":["rain"],"intent":"derain","tools":["derain_image"]}
+{"id":"I05","group":"intent","message":"计算这张图片的 PIQE 无参考质量分数。","images":["rain"],"intent":"quality","tools":["assess_image_quality"]}
+{"id":"T01","group":"tool","message":"读取图片宽度、高度、文件大小。","images":["rain"],"tools":["get_image_info"]}
+{"id":"T02","group":"tool","message":"用 YOLO 检测这张图中的车辆，只识别 car 和 truck。","images":["rain"],"tools":["detect_objects"],"classes":["car","truck"]}
+{"id":"T03","group":"tool","message":"对附件执行 HTMNet 去雨，保留原有尺寸。","images":["rain"],"tools":["derain_image"]}
+{"id":"T04","group":"tool","message":"计算附件的 BRISQUE 和 PIQE。没有参考图。","images":["rain"],"tools":["assess_image_quality"],"metrics":["brisque","piqe"]}
+{"id":"T05","group":"tool","message":"对比同一张图片与它自己的逐像素一致性。第一张为待测图、第二张明确为干净参考。计算 PSNR 和 SSIM。","images":["rain","reference"],"tools":["assess_image_quality"],"metrics":["psnr","ssim"]}
+{"id":"R01","group":"rag","message":"根据知识库中的《指标验证说明》，PSNR 需要什么参考图？写出页码。","tools":["search_knowledge"],"page":1}
+{"id":"R02","group":"rag","message":"查阅《指标验证说明》，图像去雨使用哪个模型，目标检测使用哪个模型？请引用文档。","tools":["search_knowledge"],"page":2}
+{"id":"R03","group":"rag","message":"根据《指标验证说明》，无参考图像评价工具使用哪两个指标？","tools":["search_knowledge"],"page":1}
+{"id":"R04","group":"rag","message":"请在知识库查询文档里如何配置雨滴变形系数 RZ-11777。找不到就说明缺少证据。","tools":["search_knowledge"],"empty_library":true,"expected_status":"partial"}
+{"id":"M01","group":"multi","message":"先帮我去雨，然后检测其中的车辆。检测必须使用去雨后的图。","images":["rain"],"tools":["derain_image","detect_objects"],"chain":true}
+{"id":"M02","group":"multi","message":"先去雨再检测行人，最后请调用图片信息工具读取去雨后图片的尺寸。","images":["rain"],"tools":["derain_image","detect_objects","get_image_info"],"chain":true}
+{"id":"M03","group":"multi","message":"先对原图去雨，然后计算原图与去雨图的 PIQE，对比两个实际分数。","images":["rain"],"tools":["derain_image","assess_image_quality"],"compare":true}
+{"id":"E01","group":"error","message":"检测车辆。","expected_status":"partial"}
+{"id":"E02","group":"error","message":"请计算附件的 PSNR 和 SSIM，我没有提供参考图。","images":["rain"],"tools":["assess_image_quality"],"expected_status":"partial","error_code":"REFERENCE_REQUIRED"}
+{"id":"E03","group":"error","message":"读取这张不属于我的图片。","images":["foreign"],"http_status":404,"error_code":"NOT_FOUND"}
+
